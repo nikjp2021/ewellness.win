@@ -1,0 +1,30 @@
+User-agent: *
+Disallow: /demo/
+Disallow: /admin/
+Disallow: /api/
+Disallow: /checkout/
+Disallow: /*?*
+Allow: /
+
+Sitemap: https://ewellness.win/sitemap.xml
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+# Specific directives for major crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: ChatGPTBot
+User-agent: Google-Extended
+Allow: /
+
+# Prevent indexing of sensitive pages
+User-agent: *
+Disallow: /login
+Disallow: /signup
+Disallow: /reset
+Disallow: /dashboard

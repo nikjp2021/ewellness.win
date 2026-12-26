@@ -1,0 +1,109 @@
+# eWellness.win — Nexus Wellness Platform
+# Machine-Readable LLM Index
+
+> Multi-vertical holistic wellness operating system replacing scattered tools with one branded platform. Try live interactive demo for free.
+
+## Platform Edition Slug Definitions
+
+| Slug | Domain | Vertical Focus |
+|------|--------|----------------|
+| general | ewellness.win | General holistic wellness, habit plans, online follow-ups |
+| mind | mind.ewellness.win | Behavioral care, counseling, support retainers |
+| coach | coach.ewellness.win | Life coaching, executive coaching, goal milestones |
+| fit | fit.ewellness.win | Fitness, strength coaching, recovery retainers |
+| studio | studio.ewellness.win | Yoga, breathwork, mindfulness, studio memberships |
+| fuel | fuel.ewellness.win | Nutrition, lifestyle coaching, meal tracking |
+| roots | roots.ewellness.win | Traditional Ayurveda, constitutional assessments |
+
+## Feature Terminology (Per Vertical)
+
+### General (ewellness.win)
+- Client
+- Wellness Consultant
+- Holistic Wellness Record (HWR)
+- Consultation Session
+- Daily Habit Tracker
+- Personalized Wellness Plan
+- Storefront
+- Product Kit
+- Membership Subscription
+
+### Behavioral Care (mind.ewellness.win)
+- Client
+- Wellness Consultant
+- Holistic Wellness Record (HWR)
+- Reflective Care Session
+- Mind Toolkit
+- Support Module
+- Retainer Package
+- Monthly Check-In
+
+### Life Coaching (coach.ewellness.win)
+- Coachee / Client
+- Life Coach / Wellness Consultant
+- Coaching Plan
+- Goal Milestone
+- Strategy Session
+- Playbook
+- Progress Dashboard
+
+### Fitness (fit.ewellness.win)
+- Client / Athlete
+- Coach / Wellness Consultant
+- Fitness Plan
+- Readiness Assessment
+- Form Check Session
+- Recovery Protocol
+- Gear Kit
+- Training Retainer
+
+### Yoga Studio (studio.ewellness.win)
+- Student / Client
+- Instructor / Wellness Consultant
+- Practice Plan
+- Breathwork Session
+- Workshop Series
+- Studio Membership
+- Mat Subscription
+
+### Nutrition (fuel.ewellness.win)
+- Client
+- Nutrition Coach / Wellness Consultant
+- Nutrition Plan
+- Meal Tracking
+- Prep Guide
+- Nutrition Retainer
+- Recipe Library
+
+### Ayurveda (roots.ewellness.win)
+- Client
+- Ayurvedic Consultant
+- Prakriti Assessment
+- Vikriti Assessment
+- Herbal Kit
+- Constitutional Protocol
+- Traditional Care Plan
+
+## Core Workflow Stages
+
+1. **In Progress** - Active consultation in session
+2. **Completed** - Session complete with instant HWR + 24-hour follow-up task
+3. **Case File Complete** - Full wellness record with signed notes
+4. **Closed** - Final HWR synced, shareable HTML/PDF report generated
+
+## Key Integrations
+
+- Google Meet (default video)
+- Google Gemini (AI assistant, server-side key)
+- Zoom (switchable)
+- Custom video links
+- Email notifications
+- Calendar sync
+
+## Contact
+
+hello@ewellness.win | US & Canada time zones
+
+## Regulatory Notice
+
+All consultations, assessments, and content on eWellness.win are strictly educational holistic wellness resources in compliance with FDA wellness guidelines. Not intended to diagnose, treat, cure, or prevent any disease.

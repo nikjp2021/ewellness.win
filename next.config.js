@@ -1,0 +1,19 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // Analytics
+  assetPrefix: '',
+  
+  // Performance
+  compress: true,
+  swcMinify: true,
+  
+  // Image optimization
+  images: {
+    domains: ['images.unsplash.com', 'via.placeholder.com'],
+    formats: ['image/avif', 'image/webp'],
+  },
+  
+  // Output configuration
+};
+
+module.exports = nextConfig;
