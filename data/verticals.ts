@@ -277,7 +277,8 @@ export const COACHES = [
 
 export const CONTACT = {
   email: 'hello@ewellness.win',
-  phone: '+1 (732) 915-8813',
+  phone: '+1 (425) 995-8861',
+  whatsapp: 'https://wa.me/14259958861?text=Hi%2C%20I%27d%20like%20to%20learn%20more%20about%20eWellness.win%20and%20how%20it%20can%20help%20my%20wellness%20practice%20grow.',
 };
 
 export const STACK_COMPARISON = {

@@ -1,7 +1,7 @@
 'use client';
 
-import { ArrowRight, BadgeCheck } from 'lucide-react';
-import { COACHES, PRODUCT_URL } from '../data/verticals';
+import { ArrowRight, BadgeCheck, MessageCircle } from 'lucide-react';
+import { COACHES, CONTACT, PRODUCT_URL } from '../data/verticals';
 import Reveal from './reveal';
 
 const IMG = 'https://nwos.ewellness.win/assets';
@@ -35,8 +35,14 @@ export default function Portals() {
                     habits, and review your Holistic Wellness Record (HWR).
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
-                    <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-white hover:bg-primary-dark">
-                      Client Sign In <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <a
+                      href={CONTACT.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700"
+                    >
+                      <MessageCircle className="h-4 w-4" />
+                      Chat on WhatsApp
                     </a>
                     <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-md border-2 border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary/5">
                       Create Account
@@ -62,8 +68,14 @@ export default function Portals() {
                     publish personalized wellness plans, kits and retainers in your own storefront.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
-                    <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center gap-2 rounded-md bg-primary px-5 py-3 text-sm font-semibold text-white hover:bg-primary-dark">
-                      Wellness Coach Sign In <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    <a
+                      href={CONTACT.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700"
+                    >
+                      <MessageCircle className="h-4 w-4" />
+                      Chat on WhatsApp
                     </a>
                     <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-md border-2 border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary/5">
                       Apply to Join

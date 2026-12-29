@@ -2,8 +2,8 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink } from 'lucide-react';
-import { PRODUCT_URL, WORKSPACE_TABS, type Vertical } from '../data/verticals';
+import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, MessageCircle } from 'lucide-react';
+import { CONTACT, PRODUCT_URL, WORKSPACE_TABS, type Vertical } from '../data/verticals';
 
 const STEP_LABELS = ['The Use Case', 'Video & Records', 'Delegated Tasks', 'Tailored Workspace', 'Storefront', 'Launch Demo'] as const;
 const PILLARS = ['Sleep & Recovery', 'Nutrition & Hydration', 'Movement & Energy', 'Stress & Mindset'];
@@ -196,19 +196,26 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                   <p className="mx-auto mt-4 max-w-2xl text-lg text-muted-foreground">
                     Test the live Client portal, browse the vertical-matched Storefront, try the Wellness Coach workflow, or open the Admin console to flip individual modules ON/OFF.
                   </p>
-                  <div className="mt-8 flex flex-wrap justify-center gap-3">
-                    {['Launch Client Demo', 'Storefront Demo', 'Preview as Wellness Coach', 'Admin & Full Matrix'].map((label, i) => (
-                      <button
-                        key={label}
-                        type="button"
-                        onClick={() => track('demo_launched', { vertical_id: vertical.id, entry: label })}
-                        className={`min-h-12 rounded-md px-5 py-3 text-sm font-semibold transition-colors ${i === 0 ? 'bg-primary text-white hover:bg-primary-dark' : 'border-2 border-primary text-primary hover:bg-primary/5'}`}
-                        aria-label={`${label} (opens the live product)`}
-                        onClickCapture={() => window.open(PRODUCT_URL, '_blank', 'noopener,noreferrer')}
-                      >
-                        {label}
-                      </button>
-                    ))}
+                  <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row">
+                    <a
+                      href={CONTACT.whatsapp}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
+                    >
+                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      Chat on WhatsApp to Get Started
+                    </a>
+                    <a
+                      href={PRODUCT_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-12 min-w-12 items-center justify-center rounded-md border border-primary text-primary transition-colors hover:bg-primary/5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary"
+                      aria-label="Open live demo"
+                    >
+                      <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                      <span className="sr-only">Open live demo</span>
+                    </a>
                   </div>
                 </div>
               )}

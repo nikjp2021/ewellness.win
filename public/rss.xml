@@ -1,7 +1,4 @@
-import { NextResponse } from 'next/server';
-
-export async function GET() {
-  const feed = `<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>eWellness.win — Nexus Wellness Platform</title>
@@ -15,11 +12,4 @@ export async function GET() {
       <description>Explore the platform instantly with role-based demos. No signup required.</description>
     </item>
   </channel>
-</rss>`;
-
-  return new NextResponse(feed, {
-    headers: {
-      'Content-Type': 'application/rss+xml',
-    },
-  });
-}
+</rss>

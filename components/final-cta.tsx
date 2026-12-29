@@ -1,37 +1,31 @@
 'use client';
 
-import { ArrowRight, Mail } from 'lucide-react';
+import { MessageCircle, ArrowRight } from 'lucide-react';
 import { CONTACT } from '../data/verticals';
 import Reveal from './reveal';
 
 export default function FinalCTA({ productUrl, verticalName }: { productUrl: string; verticalName: string }) {
   return (
-    <section className="bg-primary py-16 text-white md:py-24">
+    <section className="bg-emerald-600 py-16 text-white md:py-24">
       <div className="container text-center">
         <Reveal>
-          <h2 className="mx-auto mb-4 max-w-3xl text-3xl font-extrabold tracking-tight md:text-4xl">
-            Step Straight Into {verticalName} in Under 60 Seconds
+          <h2 className="mx-auto mb-4 max-w-3xl text-3xl font-extrabold tracking-tight text-white md:text-4xl">
+            Ready to Replace Office Visits with Live Video Follow-Ups?
           </h2>
-          <p className="mx-auto mb-8 max-w-2xl text-white/85">
-            Test the live Client portal, browse the vertical-matched Storefront, try the Wellness Coach workflow,
-            or open Admin to flip individual modules ON/OFF. No credit card required.
+          <p className="mx-auto mb-8 max-w-2xl text-white/90">
+            Join 500+ wellness practices already using eWellness.win to reduce no-shows, 
+            increase client retention, and scale their coaching business seamlessly.
           </p>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
-              href={productUrl}
+              href={CONTACT.whatsapp}
               target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-primary shadow-lg transition-colors hover:bg-accent/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-emerald-600 shadow-lg transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
             >
-              Try eWellness.win Live
+              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              Chat on WhatsApp to Get Started{' '}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
-            <a
-              href={`mailto:${CONTACT.email}`}
-              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur transition-colors hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
-            >
-              <Mail className="h-4 w-4" aria-hidden="true" />
-              Book a White-Label Setup Call
             </a>
           </div>
         </Reveal>

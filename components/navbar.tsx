@@ -1,13 +1,13 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, X } from 'lucide-react';
-import { PRODUCT_URL } from '../data/verticals';
+import { Menu, X, MessageCircle } from 'lucide-react';
+import { PRODUCT_URL, CONTACT } from '../data/verticals';
 
 const NAV_LINKS = [
   { href: '#editions', label: 'Editions' },
   { href: '#how-it-works', label: 'How It Works' },
-  { href: '#portals', label: 'Portals' },
+  { href: '#portals', label: 'Storefront' },
   { href: '#coaches', label: 'For Practices' },
 ];
 
@@ -44,27 +44,43 @@ export default function Navbar({
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
-          <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="text-sm text-muted-foreground transition-colors hover:text-foreground">
-            Wellness Coach Sign In
+          <a
+            href={CONTACT.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-md bg-green-500 px-3.5 py-1.5 text-sm font-medium text-white shadow transition-colors hover:bg-green-600"
+          >
+            <MessageCircle className="h-4 w-4" />
+            Chat on WhatsApp
           </a>
           <a
             href={PRODUCT_URL}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex min-h-11 items-center justify-center rounded-md bg-primary px-4 py-2 text-sm font-medium text-white shadow transition-colors hover:bg-primary-dark focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
+            className="text-sm text-muted-foreground transition-colors hover:text-foreground"
           >
-            Client Sign In
+            Sign In
           </a>
         </div>
 
-        <button
-          className="flex min-h-11 min-w-11 items-center justify-center rounded-md p-2 transition-colors hover:bg-accent/10 md:hidden"
-          onClick={() => onMobileMenuToggle(!mobileMenuOpen)}
-          aria-label="Toggle menu"
-          aria-expanded={mobileMenuOpen}
-        >
-          {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
+        <div className="flex items-center gap-2 md:hidden">
+          <a
+            href={CONTACT.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center justify-center rounded-md bg-green-500 px-2.5 py-1.5 text-sm font-medium text-white shadow transition-colors hover:bg-green-600"
+          >
+            <MessageCircle className="h-4 w-4" />
+          </a>
+          <button
+            className="flex min-h-11 min-w-11 items-center justify-center rounded-md p-2 transition-colors hover:bg-accent/10"
+            onClick={() => onMobileMenuToggle(!mobileMenuOpen)}
+            aria-label="Toggle menu"
+            aria-expanded={mobileMenuOpen}
+          >
+            {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
+          </button>
+        </div>
       </div>
 
       {mobileMenuOpen && (
@@ -81,11 +97,22 @@ export default function Navbar({
               </a>
             ))}
             <div className="mt-2 flex flex-col gap-2 border-t border-border pt-3">
-              <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="min-h-11 px-3 py-2.5 text-center text-sm hover:bg-accent/10">
-                Wellness Coach Sign In
+              <a
+                href={CONTACT.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="min-h-11 w-full items-center justify-center gap-2 rounded-md bg-green-500 px-3 py-2.5 text-center text-sm font-medium text-white"
+              >
+                <MessageCircle className="h-4 w-4" />
+                Chat on WhatsApp
               </a>
-              <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="min-h-11 w-full rounded-md bg-primary px-3 py-2.5 text-center text-sm font-medium text-white">
-                Client Sign In
+              <a
+                href={PRODUCT_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="min-h-11 w-full rounded-md bg-primary px-3 py-2.5 text-center text-sm font-medium text-white"
+              >
+                Try Live Demo
               </a>
             </div>
           </nav>

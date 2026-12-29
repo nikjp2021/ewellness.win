@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Mail, Phone } from 'lucide-react';
+import { Mail, Phone, MessageCircle } from 'lucide-react';
 import { CONTACT, PRODUCT_URL, VERTICALS } from '../data/verticals';
 
 export default function Footer() {
@@ -30,6 +30,9 @@ export default function Footer() {
               <a href={`tel:${CONTACT.phone.replace(/[^+\d]/g, '')}`} className="flex items-center gap-2 text-slate-300 transition-colors hover:text-white">
                 <Phone className="h-4 w-4" aria-hidden="true" /> {CONTACT.phone}
               </a>
+              <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-slate-300 transition-colors hover:text-white">
+                <MessageCircle className="h-4 w-4" aria-hidden="true" /> Chat on WhatsApp
+              </a>
             </div>
           </div>
 
@@ -51,9 +54,9 @@ export default function Footer() {
             <h3 className="mb-4 font-semibold text-white">Live Product</h3>
             <ul className="space-y-2.5 text-sm">
               <li><a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white">Try Live Interactive Demo</a></li>
+              <li><a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="text-slate-400 hover:text-white">Chat on WhatsApp</a></li>
               <li><a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white">Client Sign In</a></li>
               <li><a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white">Wellness Coach Sign In</a></li>
-              <li><a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="text-slate-400 hover:text-white">Apply to Join as a Coach</a></li>
               <li><a href="#how-it-works" className="text-slate-400 hover:text-white">6-Slide Walkthrough</a></li>
             </ul>
           </nav>

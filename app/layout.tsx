@@ -1,5 +1,6 @@
 import './globals.css';
 import { Plus_Jakarta_Sans } from 'next/font/google';
+import WhatsappFloat from '../components/whatsapp-float';
 
 const jakarta = Plus_Jakarta_Sans({
   weight: ['400', '500', '600', '700', '800'],
@@ -71,6 +72,7 @@ export default function RootLayout({
       <head />
       <body className="min-h-screen bg-background text-foreground antialiased">
         {children}
+        <WhatsappFloat />
       </body>
     </html>
   );
