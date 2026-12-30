@@ -222,24 +222,29 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
             </motion.div>
           </AnimatePresence>
 
-          <div className="flex items-center justify-between border-t border-border px-6 py-4 md:px-10">
-            <button
-              type="button"
-              onClick={() => go(activeStep - 1)}
-              disabled={activeStep === 0}
-              className="inline-flex min-h-11 items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium disabled:opacity-40"
-            >
-              <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Previous
-            </button>
-            <span className="text-sm text-muted-foreground">Slide {activeStep + 1} of {STEP_LABELS.length}</span>
-            <button
-              type="button"
-              onClick={() => go(activeStep + 1)}
-              disabled={activeStep === STEP_LABELS.length - 1}
-              className="inline-flex min-h-11 items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
-            >
-              Next Slide <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </button>
+          <div className="border-t border-border px-4 py-4 sm:px-6 md:px-10">
+            <p className="mb-3 text-center text-sm text-muted-foreground sm:hidden">
+              Slide {activeStep + 1} of {STEP_LABELS.length}
+            </p>
+            <div className="flex items-center justify-between gap-3">
+              <button
+                type="button"
+                onClick={() => go(activeStep - 1)}
+                disabled={activeStep === 0}
+                className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md border border-border px-4 py-2 text-sm font-medium disabled:opacity-40"
+              >
+                <ArrowLeft className="h-4 w-4" aria-hidden="true" /> Previous
+              </button>
+              <span className="hidden text-sm text-muted-foreground sm:inline">Slide {activeStep + 1} of {STEP_LABELS.length}</span>
+              <button
+                type="button"
+                onClick={() => go(activeStep + 1)}
+                disabled={activeStep === STEP_LABELS.length - 1}
+                className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-md bg-primary px-4 py-2 text-sm font-medium text-white disabled:opacity-40"
+              >
+                Next Slide <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </button>
+            </div>
           </div>
         </div>
       </div>
