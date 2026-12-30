@@ -14,8 +14,12 @@ export default function Features() {
             Storefronts for Every Practice
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-            Create your own store — your own Shopify version of products, cell retails, or products for your
-            practice.
+            A storefront is where your practice&apos;s products live: subscriptions, kits and other
+            products, all in one place.
+          </p>
+          <p className="mx-auto mt-2 max-w-2xl text-base text-muted-foreground">
+            Create your own store — your own Shopify version of products, cell retails, or products
+            for your practice.
           </p>
         </div>
 
