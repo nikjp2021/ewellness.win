@@ -59,9 +59,9 @@ export default function Hero({ activeVertical, onCTAClick, onVerticalChange }: H
 
             <ul className="space-y-3 text-muted-foreground">
               {[
-                'Cut office-visit costs by up to 80% · No commute for clients',
-                'Start in minutes · No credit card, cancel anytime',
-                'Trusted by 500+ practices — from solo coaches to multi-coach clinics',
+                '1-click Google Meet follow-ups · No commute for either side',
+                'Every session auto-recorded into the client\u2019s digital record',
+                'For solo practitioners and multi-coach teams alike',
                 'Your brand, your domain · Fully white-labeled',
               ].map((item) => (
                 <li key={item} className="flex items-start gap-2.5">
@@ -118,14 +118,16 @@ export default function Hero({ activeVertical, onCTAClick, onVerticalChange }: H
                 </span>
               </div>
               <div className="mt-3 space-y-1.5 text-xs text-muted-foreground">
-                <p className="flex justify-between"><span>Sleep this week</span><span className="font-semibold text-foreground">7h 42m avg</span></p>
-                <p className="flex justify-between"><span>Habit streak</span><span className="font-semibold text-foreground">12 days</span></p>
-                <p className="flex justify-between"><span>Next video session</span><span className="font-semibold text-foreground">Thu 10:00</span></p>
+                <p className="flex items-center gap-2">
+                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden="true" /> Every session recorded to the record
+                </p>
+                <p className="flex items-center gap-2">
+                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden="true" /> Delegated tasks between sessions
+                </p>
+                <p className="flex items-center gap-2">
+                  <CheckCircle2 className="h-3.5 w-3.5 shrink-0 text-emerald-600" aria-hidden="true" /> Daily check-ins logged for every client
+                </p>
               </div>
-              <div className="mt-3 h-1.5 overflow-hidden rounded-full bg-slate-100" aria-hidden="true">
-                <div className="h-full w-[78%] rounded-full bg-gradient-to-r from-emerald-500 to-teal-500" />
-              </div>
-              <p className="mt-1.5 text-[11px] text-muted-foreground">Wellness plan · 78% on track</p>
             </div>
 
             {/* Edition thumbnails */}

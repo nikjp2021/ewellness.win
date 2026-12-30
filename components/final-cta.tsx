@@ -9,15 +9,14 @@ export default function FinalCTA({ productUrl, verticalName }: { productUrl: str
   const bg = VERTICALS[0]!;
 
   return (
-    <section className="relative overflow-hidden py-16 text-white md:py-24">
+    <section className="relative overflow-hidden bg-gradient-to-br from-emerald-700 to-teal-900 py-16 text-white md:py-24">
       <img
         src={bg.image}
         alt=""
         aria-hidden="true"
         loading="lazy"
-        className="absolute inset-0 h-full w-full object-cover"
+        className="absolute inset-0 h-full w-full object-cover opacity-[0.12]"
       />
-      <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-br from-emerald-700/92 via-emerald-800/88 to-teal-900/90" />
 
       <div className="container relative text-center">
         <Reveal>
@@ -25,12 +24,12 @@ export default function FinalCTA({ productUrl, verticalName }: { productUrl: str
             Ready to Replace Office Visits with Live Video Follow-Ups?
           </h2>
           <p className="mx-auto mb-6 max-w-2xl text-white/90">
-            Join 500+ wellness practices already using eWellness.win to reduce no-shows,
-            increase client retention, and scale their coaching business seamlessly.
+Reduce no-shows, keep clients engaged between sessions, and run every consultation
+            from one branded digital record — on your own domain.
           </p>
           <ul className="mb-8 flex flex-wrap items-center justify-center gap-2" aria-label="Built for">
             {['Coaches', 'Clinics & therapists', 'Fitness trainers', 'Yoga & breathwork studios', 'Nutritionists', 'Consultants'].map((label) => (
-              <li key={label} className="rounded-full border border-white/30 bg-white/10 px-3 py-1 text-xs font-semibold backdrop-blur">
+              <li key={label} className="rounded-full bg-white px-3 py-1 text-xs font-bold text-emerald-800 shadow">
                 {label}
               </li>
             ))}

@@ -8,7 +8,6 @@ import VerticalSelector from '../components/vertical-selector';
 import InteractiveDeck from '../components/interactive-deck';
 import Portals from '../components/portals';
 import Features from '../components/features';
-import Testimonials from '../components/testimonials';
 import StackComparison from '../components/stack-comparison';
 import FAQ from '../components/faq';
 import FinalCTA from '../components/final-cta';
@@ -48,8 +47,6 @@ export default function HomePage() {
         <Portals />
 
         <Features />
-
-        <Testimonials />
 
         <StackComparison />
 

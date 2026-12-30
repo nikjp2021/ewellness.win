@@ -135,7 +135,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                       </span>
                       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-slate-950/85 px-4 py-2.5 text-xs backdrop-blur">
                         <span className="font-semibold">Follow-up · {vertical.name}</span>
-                        <span className="text-white/80">00:24:18</span>
+                        <span className="text-white/80">Recording…</span>
                       </div>
                     </div>
                     <div className="flex items-center justify-between px-4 py-3">
@@ -172,22 +172,11 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                   {/* Coded weekly-progress visual */}
                   <div className="rounded-2xl border border-border bg-gradient-to-b from-emerald-50/70 to-white p-6 shadow-sm">
                     <p className="text-xs font-bold uppercase tracking-wider text-primary">This week · at a glance</p>
-                    <div className="mt-5 space-y-5">
-                      {[
-                        { label: 'Sleep & Recovery', pct: 82 },
-                        { label: 'Nutrition & Hydration', pct: 64 },
-                        { label: 'Movement & Energy', pct: 71 },
-                        { label: 'Stress & Mindset', pct: 55 },
-                      ].map((row) => (
-                        <div key={row.label}>
-                          <p className="flex items-center justify-between text-sm">
-                            <span className="font-medium text-foreground">{row.label}</span>
-                            <span className="font-bold text-emerald-700">{row.pct}%</span>
-                          </p>
-                          <div className="mt-1.5 h-2 overflow-hidden rounded-full bg-slate-100" aria-hidden="true">
-                            <div className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500" style={{ width: `${row.pct}%` }} />
-                          </div>
-                        </div>
+                    <div className="mt-5 space-y-4">
+                      {PILLARS.map((p) => (
+                        <p key={p} className="flex items-center gap-2 text-sm font-medium text-foreground">
+                          <CheckCircle2 className="h-4 w-4 shrink-0 text-emerald-600" aria-hidden="true" /> {p} tracked in the record
+                        </p>
                       ))}
                     </div>
                     <p className="mt-6 flex items-center gap-2 rounded-lg bg-emerald-600/10 px-3.5 py-2.5 text-sm font-medium text-emerald-800">

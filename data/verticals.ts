@@ -285,7 +285,7 @@ export const STACK_COMPARISON = {
   title: 'One Platform vs. Six Tools',
   headers: ['Feature', 'Typical 6-Tool Stack', 'eWellness.win'],
   rows: [
-    { feature: 'Monthly cost', competitor: '$150–$300', ewellness: '<strong>Starting lower, one bill</strong>' },
+    { feature: 'Monthly cost', competitor: 'Multiple separate subscriptions', ewellness: '<strong>One platform, one bill</strong>' },
     { feature: 'Client login experience', competitor: '3–5 logins required', ewellness: '<strong>Single branded portal</strong>' },
     { feature: 'Continuity between tools', competitor: 'Poor — data scattered', ewellness: '<strong>Video → records → tasks, synced</strong>' },
     { feature: 'Brand consistency', competitor: 'Mixed — multiple logos', ewellness: '<strong>Your brand, your domain</strong>' },
