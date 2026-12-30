@@ -20,13 +20,19 @@ export default function Portals() {
 
           <div className="grid gap-6 lg:grid-cols-2">
             <Reveal>
-              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-sm">
-                <img
-                  src={`${IMG}/nexus_client_habits_1797356281325-BG6RJqtH.jpg`}
-                  alt="Nexus Wellness client workspace with daily habit tracking"
-                  loading="lazy"
-                  className="aspect-[16/8] w-full object-cover"
-                />
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition-shadow hover:shadow-xl">
+                <div className="relative overflow-hidden">
+                  <img
+                    src={`${IMG}/nexus_client_habits_1797356281325-BG6RJqtH.jpg`}
+                    alt="Nexus Wellness client workspace with daily habit tracking"
+                    loading="lazy"
+                    className="aspect-[16/8] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-emerald-800 backdrop-blur">
+                    Daily wins · streaks · personal plans
+                  </span>
+                </div>
                 <div className="flex flex-1 flex-col p-6 md:p-8">
                   <p className="text-xs font-bold uppercase tracking-wider text-primary">Open Client Registration</p>
                   <h3 className="mt-1 text-2xl font-bold text-foreground">For Clients</h3>
@@ -53,13 +59,19 @@ export default function Portals() {
             </Reveal>
 
             <Reveal delay={0.1}>
-              <article className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-sm">
-                <img
-                  src={`${IMG}/nexus_coach_desk_1797356281993-_sLCIH7w.jpg`}
-                  alt="Nexus Wellness Wellness Coach workspace"
-                  loading="lazy"
-                  className="aspect-[16/8] w-full object-cover"
-                />
+              <article className="group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-background shadow-sm transition-shadow hover:shadow-xl">
+                <div className="relative overflow-hidden">
+                  <img
+                    src={`${IMG}/nexus_coach_desk_1797356281993-_sLCIH7w.jpg`}
+                    alt="Nexus Wellness Wellness Coach workspace"
+                    loading="lazy"
+                    className="aspect-[16/8] w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-emerald-800 backdrop-blur">
+                    Sessions · case sheets · your storefront
+                  </span>
+                </div>
                 <div className="flex flex-1 flex-col p-6 md:p-8">
                   <p className="text-xs font-bold uppercase tracking-wider text-primary">Verified Wellness Coach Access</p>
                   <h3 className="mt-1 text-2xl font-bold text-foreground">For Wellness Coaches</h3>
@@ -100,7 +112,7 @@ export default function Portals() {
               <Reveal key={coach.name} delay={i * 0.1}>
                 <article className="h-full rounded-2xl border border-border bg-background p-6 shadow-sm transition-shadow hover:shadow-lg">
                   <div className="flex items-center gap-4">
-                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-primary text-lg font-bold text-white" aria-hidden="true">
+                    <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-500 to-teal-700 text-lg font-bold text-white shadow-md ring-2 ring-emerald-100" aria-hidden="true">
                       {coach.initials}
                     </span>
                     <div>

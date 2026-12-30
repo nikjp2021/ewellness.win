@@ -10,7 +10,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata = {
   title: 'eWellness.win — Electronic Wellness, Built to Win',
-  description: 'Multi-vertical holistic wellness operating system replacing scattered tools with one branded platform. Try live interactive demo for free.',
+  description: 'One personal record and video-consultation platform for any practice that meets clients 1:1 — coaches, clinics, studios, trainers, nutritionists and consultants, under your own brand. Try live interactive demo for free.',
   keywords: 'wellness platform, Google Meet, Holistic Wellness Record, HWR, behavioral coaching, life coaching, fitness, yoga, nutrition, Ayurveda',
   authors: [{ name: 'Nexus Wellness OS' }],
   creator: 'ewellness.win',
@@ -26,7 +26,7 @@ export const metadata = {
   manifest: '/site.webmanifest',
   openGraph: {
     title: 'eWellness.win — Electronic Wellness, Built to Win',
-    description: 'Multi-vertical holistic wellness operating system replacing scattered tools with one branded platform.',
+    description: 'One personal record and video-consultation platform for any practice that meets clients 1:1 — coaches, clinics, studios, trainers, nutritionists and consultants, under your own brand.',
     url: 'https://ewellness.win',
     siteName: 'eWellness.win',
     images: [
@@ -43,7 +43,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'eWellness.win — Electronic Wellness, Built to Win',
-    description: 'Multi-vertical holistic wellness operating system replacing scattered tools with one branded platform.',
+    description: 'One personal record and video-consultation platform for any practice that meets clients 1:1 — coaches, clinics, studios, trainers, nutritionists and consultants, under your own brand.',
     images: ['https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&h=630&fit=crop'],
   },
   robots: {

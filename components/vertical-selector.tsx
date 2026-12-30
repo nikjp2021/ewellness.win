@@ -1,7 +1,7 @@
 'use client';
 
-import { ArrowRight } from 'lucide-react';
-import type { Vertical } from '../data/verticals';
+import { ArrowRight, MessageCircle, UserRoundPlus } from 'lucide-react';
+import { CONTACT, type Vertical } from '../data/verticals';
 import Reveal from './reveal';
 
 interface VerticalSelectorProps {
@@ -24,12 +24,12 @@ export default function VerticalSelector({ verticals, activeVertical, onSelect }
             The eWellness.win Series · Powered by Nexus Wellness OS · 6-Slide Walkthrough
           </p>
           <h2 className="mx-auto mb-4 max-w-3xl text-center text-3xl font-extrabold tracking-tight text-foreground md:text-4xl">
-            Seven Specialized Editions Built for Live Video Follow-Ups, Storefronts &amp; Everyday Wins
+            Start with the closest match — the record underneath is the same
           </h2>
           <p className="mx-auto mb-12 max-w-2xl text-center text-lg text-muted-foreground">
-            Select any <span className="font-medium text-foreground">*.ewellness.win</span> edition below to flip
-            through its 6-page story deck: how practitioners replace costly office follow-ups with online video
-            calls, publish vertical-matched storefront offerings, and delegate tasks between sessions.
+            Every edition runs on one idea: a personal record per client plus ongoing video consultations.
+            Language, modules and storefront offerings adapt to your practice — from coaching and clinics
+            to fitness, studios and nutrition, with Ayurveda &amp; therapy centres covered by Roots.
           </p>
         </Reveal>
 
@@ -59,7 +59,8 @@ export default function VerticalSelector({ verticals, activeVertical, onSelect }
                       {v.category}
                     </p>
                     <h3 className="mt-1 text-lg font-bold text-foreground">{v.name}</h3>
-                    <p className="mt-2 flex-1 text-sm text-muted-foreground">{v.blurb}</p>
+                    <p className="mt-2 text-sm text-muted-foreground">{v.blurb}</p>
+                    <p className="mt-2 flex-1 text-xs font-medium uppercase tracking-wide text-muted-foreground/80">For {v.audience}</p>
                     <div className="mt-4 flex items-center justify-between">
                       <span className="text-sm font-medium text-muted-foreground">{v.domain}</span>
                       <button
@@ -77,6 +78,32 @@ export default function VerticalSelector({ verticals, activeVertical, onSelect }
               </Reveal>
             );
           })}
+
+          {/* Fills the grid after Roots — "your practice" tile */}
+          <Reveal delay={0.08}>
+            <article className="flex h-full flex-col justify-between overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-600 via-teal-700 to-emerald-800 p-6 text-white shadow-sm">
+              <div>
+                <span className="inline-flex h-12 w-12 items-center justify-center rounded-xl bg-white/15 ring-1 ring-white/25">
+                  <UserRoundPlus className="h-6 w-6" aria-hidden="true" />
+                </span>
+                <h3 className="mt-4 text-xl font-bold">Don&apos;t see your exact practice?</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/85">
+                  If you keep a personal record for each client and meet them on an ongoing basis,
+                  this is built for you. Pick the closest edition, then rename tabs and toggle
+                  modules under your own brand and domain.
+                </p>
+              </div>
+              <a
+                href={CONTACT.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-emerald-700 shadow transition-colors hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
+              >
+                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                Chat on WhatsApp — find your edition
+              </a>
+            </article>
+          </Reveal>
         </div>
       </div>
     </section>

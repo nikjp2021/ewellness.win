@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowRight, MessageCircle, Star } from 'lucide-react';
+import { ArrowRight, MessageCircle, Quote, Star } from 'lucide-react';
 import { CONTACT } from '../data/verticals';
 
 interface Testimonial {
@@ -8,6 +8,7 @@ interface Testimonial {
   title: string;
   quote: string;
   rating: number;
+  metric: string;
 }
 
 const testimonials: Testimonial[] = [
@@ -16,18 +17,21 @@ const testimonials: Testimonial[] = [
     title: 'Founder, Mindful Living Counseling',
     quote: 'My office visit costs dropped 70% in the first month. Clients love the convenience of video follow-ups and the automatic record-keeping saves me 5 hours a week.',
     rating: 5,
+    metric: '−70% visit costs',
   },
   {
     name: 'Marcus Rodriguez, NASM-CPT',
     title: 'Head Coach, Apex Performance Lab',
     quote: 'We replaced 3 different tools with eWellness.win. The integrated video sessions + habit tracking + storefront is a game-changer for our athletes.',
     rating: 5,
+    metric: '3 tools → 1 platform',
   },
   {
     name: 'Diana Patel, RDN',
     title: 'Founder, Nourished Nutrition',
     quote: 'My nutrition coaching business doubled since switching to video follow-ups. The meal-photo logging and AI insights help me give better guidance in half the time.',
     rating: 5,
+    metric: '2× coaching revenue',
   },
 ];
 
@@ -44,21 +48,33 @@ export default function Testimonials() {
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3 max-w-4xl mx-auto">
-          {testimonials.map((t) => (
-            <div key={t.name} className="bg-background rounded-xl border border-border p-6 shadow-sm">
-              <div className="flex items-center gap-1 mb-3">
-                {[...Array(t.rating)].map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current text-amber-400" />
-                ))}
-              </div>
-              <p className="text-muted-foreground mb-4">"{t.quote}"</p>
-              <div>
-                <p className="font-semibold text-foreground">{t.name}</p>
-                <p className="text-sm text-muted-foreground">{t.title}</p>
-              </div>
-            </div>
-          ))}
+        <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-3">
+          {testimonials.map((t) => {
+            const initials = t.name.split(' ').slice(0, 2).map((w) => w[0]).join('');
+            return (
+              <figure key={t.name} className="relative flex flex-col overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-lg">
+                <Quote className="absolute -right-2 -top-2 h-16 w-16 text-emerald-600/10" aria-hidden="true" />
+                <div className="mb-3 flex items-center justify-between">
+                  <span className="flex items-center gap-0.5" aria-label={`${t.rating} out of 5 stars`}>
+                    {[...Array(t.rating)].map((_, i) => (
+                      <Star key={i} className="h-4 w-4 fill-current text-amber-400" aria-hidden="true" />
+                    ))}
+                  </span>
+                  <span className="rounded-full bg-emerald-600/10 px-2.5 py-1 text-[11px] font-bold text-emerald-700">{t.metric}</span>
+                </div>
+                <blockquote className="relative flex-1 text-muted-foreground">"{t.quote}"</blockquote>
+                <figcaption className="mt-5 flex items-center gap-3 border-t border-border pt-4">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-500 to-teal-700 text-sm font-bold text-white ring-2 ring-emerald-100" aria-hidden="true">
+                    {initials}
+                  </span>
+                  <span>
+                    <span className="block font-semibold text-foreground">{t.name}</span>
+                    <span className="block text-sm text-muted-foreground">{t.title}</span>
+                  </span>
+                </figcaption>
+              </figure>
+            );
+          })}
         </div>
 
         <div className="mt-12 text-center">

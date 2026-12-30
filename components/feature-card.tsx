@@ -23,8 +23,9 @@ const iconMap: { [key: string]: React.ReactNode } = {
 
 export default function FeatureCard({ feature }: FeatureCardProps) {
   return (
-    <div className="group relative rounded-xl border border-border bg-background p-6 shadow-sm transition-all duration-200 hover:shadow-md hover:-translate-y-1">
-      <div className="inline-flex items-center justify-center w-12 h-12 rounded-lg bg-primary/10 text-primary mb-4">
+    <div className="group relative overflow-hidden rounded-2xl border border-border bg-background p-6 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-emerald-500/40 hover:shadow-lg">
+      <div aria-hidden="true" className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-emerald-500 via-teal-500 to-emerald-300 opacity-0 transition-opacity group-hover:opacity-100" />
+      <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 text-white shadow-md">
         {feature.icon ? iconMap[feature.icon] : <BarChart3 className="h-6 w-6" />}
       </div>
       <h3 className="text-lg font-semibold text-foreground mb-2">

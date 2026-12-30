@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Plus, Minus } from 'lucide-react';
+import { VERTICALS } from '../data/verticals';
 
 interface FAQItem {
   question: string;
@@ -10,6 +11,10 @@ interface FAQItem {
 }
 
 const faqItems: FAQItem[] = [
+  {
+    question: 'Is this only for wellness businesses?',
+    answer: 'No. eWellness.win fits any business that keeps a personal record for each client and meets them on an ongoing 1:1 basis — coaching, clinics and therapy, fitness, yoga and breathwork studios, nutrition, and consulting or advisory practices. Pick the closest edition, then rename tabs and toggle modules to match how you work.',
+  },
   {
     question: 'Can I run this under my own domain, logo, and brand colors?',
     answer: 'Absolutely. Every tenant gets full white-label control over domain, logo, colors, and modular feature visibility.',
@@ -38,17 +43,33 @@ const faqItems: FAQItem[] = [
 
 export default function FAQ() {
   const [openItem, setOpenItem] = useState<number | null>(null);
+  const sideImage = VERTICALS.find((v) => v.id === 'mind') ?? VERTICALS[0]!;
 
   return (
     <section id="faq" className="py-16 md:py-24 bg-accent/5">
-      <div className="container mx-auto px-4">
+      <div className="container">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-foreground mb-4">
             Frequently Asked Questions
           </h2>
         </div>
-        
-        <div className="max-w-3xl mx-auto">
+
+        <div className="grid items-start gap-8 lg:grid-cols-[0.85fr_1.15fr]">
+          <figure className="relative overflow-hidden rounded-3xl shadow-xl ring-1 ring-black/5 lg:sticky lg:top-24">
+            <img
+              src={sideImage.image}
+              alt={sideImage.imageAlt}
+              loading="lazy"
+              className="aspect-[4/3] w-full object-cover lg:aspect-[3/4] lg:max-h-[560px]"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
+            <figcaption className="absolute inset-x-0 bottom-0 p-5 text-white">
+              <span className="block text-base font-bold">Between sessions, progress keeps moving</span>
+              <span className="block text-sm text-white/85">Daily check-ins and tasks land in the same record as every video session.</span>
+            </figcaption>
+          </figure>
+
+          <div>
           <div className="border border-border rounded-xl bg-background">
             {faqItems.map((item, index) => (
               <div 
@@ -77,6 +98,7 @@ export default function FAQ() {
                 )}
               </div>
             ))}
+          </div>
           </div>
         </div>
       </div>
