@@ -11,12 +11,27 @@ export default function Features() {
       <div className="container">
         <div className="mb-10 text-center">
           <h2 className="mb-4 text-3xl font-bold text-foreground">
-            Powered by Purpose-Built Features
+            Storefronts for Every Practice
           </h2>
           <p className="mx-auto max-w-2xl text-lg text-muted-foreground">
-            For any business built on a personal record and ongoing consultations — easy for your
-            clients, powerful for your team.
+            Create your own store — your own Shopify version of products, cell retails, or products for your
+            practice.
           </p>
+        </div>
+
+        {/* Storefront products per edition */}
+        <div className="mb-12">
+          <h3 className="mb-2 text-2xl font-bold text-foreground">Storefront products per edition</h3>
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {VERTICALS.flatMap((v) => v.storefront.map((p) => (
+              <div key={p.code} className="rounded-xl border border-border bg-background p-4 shadow-sm">
+                <span className="text-xs font-bold uppercase tracking-wider text-primary">{p.tag}</span>
+                <h4 className="mt-1 font-bold text-foreground">{p.name}</h4>
+                <p className="mt-1 text-sm text-muted-foreground">{p.detail}</p>
+                <p className="mt-2 font-semibold text-foreground">{p.price}</p>
+              </div>
+            )))}
+          </div>
         </div>
 
         <figure className="relative mb-10 overflow-hidden rounded-3xl shadow-xl ring-1 ring-black/5">

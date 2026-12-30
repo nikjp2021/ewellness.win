@@ -1,5 +1,5 @@
 import { Check, X } from 'lucide-react';
-import { STACK_COMPARISON } from '../data/verticals';
+import { COACHES, STACK_COMPARISON, VERTICALS } from '../data/verticals';
 
 export default function StackComparison() {
   return (
@@ -7,15 +7,53 @@ export default function StackComparison() {
       <div className="container">
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-3xl font-bold text-foreground">
-            {STACK_COMPARISON.title}
+            For Practices
           </h2>
           <p className="mx-auto max-w-2xl text-muted-foreground">
-            One login, one record, one bill — instead of stitching together scheduling, video,
-            records, tasks and payments for every client.
+            Verified coaches and the editions that fit other practices.
           </p>
         </div>
 
+        {/* Coaches */}
+        <div className="mb-12">
+          <h3 className="mb-4 text-2xl font-bold text-foreground">Coaches</h3>
+          <div className="grid gap-6 md:grid-cols-2">
+            {COACHES.map((coach) => (
+              <div key={coach.name} className="rounded-xl border border-border bg-background p-5 shadow-sm">
+                <div className="flex items-center gap-3">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-500 to-teal-700 text-sm font-bold text-white" aria-hidden="true">
+                    {coach.initials}
+                  </span>
+                  <div>
+                    <h4 className="font-bold text-foreground">{coach.name}</h4>
+                    <p className="text-sm text-muted-foreground">{coach.credentials}</p>
+                  </div>
+                </div>
+                <p className="mt-3 text-sm text-muted-foreground">{coach.bio}</p>
+                <p className="mt-2 text-sm font-semibold text-foreground">{coach.price}<span className="text-sm font-normal text-muted-foreground"> /session</span></p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Editions & Uses */}
+        <div className="mb-12">
+          <h3 className="mb-4 text-2xl font-bold text-foreground">Editions &amp; Uses</h3>
+          <div className="grid gap-4 md:grid-cols-2">
+            {VERTICALS.map((v) => (
+              <div key={v.id} className="rounded-xl border border-border bg-background p-5 shadow-sm">
+                <h4 className="font-bold text-foreground">{v.name}</h4>
+                <p className="mt-1 text-sm text-muted-foreground">{v.audience}</p>
+                <p className="mt-2 text-sm text-muted-foreground">{v.useCaseTitle}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
         <div className="mx-auto max-w-4xl">
+          <p className="mb-4 text-center text-sm font-bold uppercase tracking-wider text-muted-foreground">
+            {STACK_COMPARISON.title}
+          </p>
           <div className="overflow-x-auto rounded-2xl shadow-lg ring-1 ring-black/5">
             <table className="w-full min-w-[520px] border-collapse overflow-hidden bg-background">
               <thead>
