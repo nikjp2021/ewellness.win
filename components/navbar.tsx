@@ -8,8 +8,8 @@ import { PRODUCT_URL, CONTACT } from '../data/verticals';
 const NAV_LINKS = [
   { href: '#editions', label: 'Editions' },
   { href: '#how-it-works', label: 'How It Works' },
-  { href: '#portals', label: 'Storefront' },
-  { href: '#coaches', label: 'For Practices' },
+  { href: '#storefront', label: 'Storefront' },
+  { href: '#for-practices', label: 'For Practices' },
 ];
 
 export default function Navbar({
