@@ -20,7 +20,7 @@
 ### General (ewellness.win)
 - Client
 - Wellness Consultant
-- Holistic Wellness Record (HWR)
+- Digital record
 - Consultation Session
 - Daily Habit Tracker
 - Personalized Wellness Plan
@@ -31,7 +31,7 @@
 ### Behavioral Care (mind.ewellness.win)
 - Client
 - Wellness Consultant
-- Holistic Wellness Record (HWR)
+- Digital record
 - Reflective Care Session
 - Mind Toolkit
 - Support Module
@@ -87,9 +87,9 @@
 ## Core Workflow Stages
 
 1. **In Progress** - Active consultation in session
-2. **Completed** - Session complete with instant HWR + 24-hour follow-up task
+2. **Completed** - Session complete with instant digital-record update + 24-hour follow-up task
 3. **Case File Complete** - Full wellness record with signed notes
-4. **Closed** - Final HWR synced, shareable HTML/PDF report generated
+4. **Closed** - Final record synced, shareable HTML/PDF report generated
 
 ## Key Integrations
 

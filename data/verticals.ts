@@ -40,7 +40,7 @@ export const VERTICALS: Vertical[] = [
     accent: '#0F766E',
     useCaseTitle: 'Why Online Video Follow-Ups Replace Costly Office Visits',
     useCaseBody:
-      'Replaces costly in-office 30-min check-ins with Google Meet video calls. Every habit, vital and HWR summary syncs directly into the client account.',
+      'Replaces costly in-office 30-min check-ins with Google Meet video calls. Every habit, vital and session note syncs directly into the client\u2019s digital record.',
     videoBody:
       'Review client sleep, energy & adherence wins before launching a live Google Meet follow-up. General health vitals, sleep/stress intake, AI meal photos, video session wins & 4-pillar action plans are captured automatically after each call.',
     tasks: [
@@ -49,7 +49,7 @@ export const VERTICALS: Vertical[] = [
       'Evening wind-down log before 10:00 PM',
     ],
     storefront: [
-      { code: 'EW-WEL-SUB01', tag: 'Retainer', name: 'Health Coach Monthly Video Coaching Subscription', detail: 'Ongoing 1-on-1 remote accountability with full Holistic Wellness Record (HWR) tracking and delegated weekly milestones.', price: '$119/mo' },
+      { code: 'EW-WEL-SUB01', tag: 'Retainer', name: 'Health Coach Monthly Video Coaching Subscription', detail: 'Ongoing 1-on-1 remote accountability with full digital-record tracking and delegated weekly milestones.', price: '$119/mo' },
       { code: 'EW-WEL-KIT01', tag: 'Curated Toolkit', name: 'Daily Energy & Sleep Reset Kit (30-Day)', detail: 'Everything needed to put your Health Coach plan into motion at home between live video follow-ups.', price: '$79' },
       { code: 'EW-WEL-PRD01', tag: 'Daily Essentials', name: 'Clean Electrolyte & Recovery Complex', detail: 'Zero-sugar mineral hydration formula supporting crisp cognitive focus, cellular hydration, and physical recovery.', price: '$36' },
     ],
@@ -295,6 +295,6 @@ export const STACK_COMPARISON = {
 
 export const WORKSPACE_TABS = {
   client: ['Dashboard', 'Meeting Space', 'Daily Wellness Plan', 'Diet & Meal Log', 'Secure Messages', 'Membership & Plans', 'Wellness Academy', 'Protocols Library'],
-  coach: ['Client Profile', 'Coaching Sessions & HWR', 'Client Case Sheets', 'Delegated Tasks', 'Wellness Coach Directory', 'Storefront', 'Settings'],
+  coach: ['Client Profile', 'Coaching Sessions & Records', 'Client Case Sheets', 'Delegated Tasks', 'Wellness Coach Directory', 'Storefront', 'Settings'],
   admin: ['Verticals & Modules', 'Landing & Portal Branding', 'Roles & Access', 'Audit Logs'],
 };

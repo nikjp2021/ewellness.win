@@ -38,7 +38,7 @@ export default function WellnessScopeDisclaimer() {
         <p>
           <strong>Client</strong> (not patient), 
           <strong>Wellness Consultant</strong> (not doctor), 
-          <strong>Holistic Wellness Record (HWR)</strong> (not medical prescription)
+          <strong>Digital record</strong> (not a medical record or prescription)
         </p>
 
         <h2>Limited Liability</h2>

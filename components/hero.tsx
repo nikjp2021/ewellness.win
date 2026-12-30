@@ -81,7 +81,7 @@ export default function Hero({ activeVertical, onCTAClick, onVerticalChange }: H
                 alt={vertical.imageAlt}
                 className="h-full w-full object-cover"
               />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent p-5 pt-14 text-white">
+              <div className="absolute inset-x-0 bottom-0 border-t border-white/15 bg-slate-950/85 p-5 text-white backdrop-blur-md">
                 <p className="text-xs font-semibold uppercase tracking-wider text-white/80">
                   {vertical.category} · {vertical.modules}/13 modules
                 </p>

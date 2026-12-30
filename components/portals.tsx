@@ -1,6 +1,7 @@
 'use client';
 
-import { ArrowRight, BadgeCheck, MessageCircle } from 'lucide-react';
+import { ArrowRight, BadgeCheck } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { COACHES, CONTACT, PRODUCT_URL } from '../data/verticals';
 import Reveal from './reveal';
 
@@ -28,8 +29,8 @@ export default function Portals() {
                     loading="lazy"
                     className="aspect-[16/8] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-emerald-800 backdrop-blur">
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-emerald-800 shadow">
                     Daily wins · streaks · personal plans
                   </span>
                 </div>
@@ -38,7 +39,7 @@ export default function Portals() {
                   <h3 className="mt-1 text-2xl font-bold text-foreground">For Clients</h3>
                   <p className="mt-3 flex-1 text-muted-foreground">
                     Complete your well-being intake, join 1-click video coaching sessions, track daily wins and
-                    habits, and review your Holistic Wellness Record (HWR).
+                    habits, and review your personal digital record.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
                     <a
@@ -47,7 +48,7 @@ export default function Portals() {
                       rel="noopener noreferrer"
                       className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700"
                     >
-                      <MessageCircle className="h-4 w-4" />
+                      <WhatsAppIcon className="h-4 w-4" />
                       Chat on WhatsApp
                     </a>
                     <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-md border-2 border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary/5">
@@ -67,8 +68,8 @@ export default function Portals() {
                     loading="lazy"
                     className="aspect-[16/8] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 text-xs font-semibold text-emerald-800 backdrop-blur">
+                  <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent" />
+                  <span className="absolute bottom-3 left-3 rounded-full bg-white px-3 py-1 text-xs font-bold text-emerald-800 shadow">
                     Sessions · case sheets · your storefront
                   </span>
                 </div>
@@ -86,7 +87,7 @@ export default function Portals() {
                       rel="noopener noreferrer"
                       className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700"
                     >
-                      <MessageCircle className="h-4 w-4" />
+                      <WhatsAppIcon className="h-4 w-4" />
                       Chat on WhatsApp
                     </a>
                     <a href={PRODUCT_URL} target="_blank" rel="noreferrer" className="inline-flex min-h-12 items-center rounded-md border-2 border-primary px-5 py-3 text-sm font-semibold text-primary hover:bg-primary/5">

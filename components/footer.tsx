@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Mail, Phone, MessageCircle } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { CONTACT, PRODUCT_URL, VERTICALS } from '../data/verticals';
 
 export default function Footer() {
@@ -20,8 +21,8 @@ export default function Footer() {
               </span>
             </Link>
             <p className="mt-4 text-sm text-slate-400">
-              Electronic wellness, everyday wins. Powered by Nexus Wellness OS: live video follow-ups, Holistic
-              Wellness Records, delegated tasks and vertical-matched storefronts for seven editions.
+              Electronic wellness, everyday wins. Powered by Nexus Wellness OS: live video follow-ups, personal
+              digital records, delegated tasks and editions for seven kinds of practice.
             </p>
             <div className="mt-5 space-y-2 text-sm">
               <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-2 text-slate-300 transition-colors hover:text-white">
@@ -31,7 +32,7 @@ export default function Footer() {
                 <Phone className="h-4 w-4" aria-hidden="true" /> {CONTACT.phone}
               </a>
               <a href={CONTACT.whatsapp} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-slate-300 transition-colors hover:text-white">
-                <MessageCircle className="h-4 w-4" aria-hidden="true" /> Chat on WhatsApp
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" /> Chat on WhatsApp
               </a>
             </div>
           </div>

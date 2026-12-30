@@ -1,6 +1,7 @@
 'use client';
 
-import { MessageCircle, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { CONTACT, VERTICALS } from '../data/verticals';
 import Reveal from './reveal';
 
@@ -41,7 +42,7 @@ export default function FinalCTA({ productUrl, verticalName }: { productUrl: str
               rel="noopener noreferrer"
               className="inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-6 py-3 text-sm font-semibold text-emerald-600 shadow-lg transition-colors hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
             >
-              <MessageCircle className="h-4 w-4" aria-hidden="true" />
+              <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
               Chat on WhatsApp to Get Started{' '}
               <ArrowRight className="h-4 w-4" aria-hidden="true" />
             </a>

@@ -26,8 +26,8 @@ export default function Features() {
             loading="lazy"
             className="h-56 w-full object-cover sm:h-72 md:h-80"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
-          <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 p-5 text-white sm:p-7">
+          <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/40 to-transparent" />
+          <figcaption className="absolute inset-x-0 bottom-0 flex flex-wrap items-end justify-between gap-3 border-t border-white/15 bg-slate-950/65 p-5 text-white backdrop-blur-md sm:p-7">
             <span>
               <span className="block text-lg font-bold sm:text-xl">One workspace, everything in sync</span>
               <span className="block text-sm text-white/85">Video sessions · client records · delegated tasks · storefront</span>

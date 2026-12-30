@@ -1,6 +1,7 @@
 'use client';
 
-import { ArrowRight, MessageCircle, UserRoundPlus } from 'lucide-react';
+import { ArrowRight, UserRoundPlus } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { CONTACT, type Vertical } from '../data/verticals';
 import Reveal from './reveal';
 
@@ -50,7 +51,7 @@ export default function VerticalSelector({ verticals, activeVertical, onSelect }
                       loading="lazy"
                       className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                     />
-                    <span className="absolute right-3 top-3 rounded-full bg-black/55 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur">
+                    <span className="absolute right-3 top-3 rounded-full bg-slate-950/85 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur">
                       {v.modules}/13 modules
                     </span>
                   </div>
@@ -99,7 +100,7 @@ export default function VerticalSelector({ verticals, activeVertical, onSelect }
                 rel="noopener noreferrer"
                 className="mt-6 inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-semibold text-emerald-700 shadow transition-colors hover:bg-emerald-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
               >
-                <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
                 Chat on WhatsApp — find your edition
               </a>
             </article>

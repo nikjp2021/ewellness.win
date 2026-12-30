@@ -1,6 +1,7 @@
 'use client';
 
-import { ArrowRight, MessageCircle, Quote, Star } from 'lucide-react';
+import { ArrowRight, Quote, Star } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { CONTACT } from '../data/verticals';
 
 interface Testimonial {
@@ -84,7 +85,7 @@ export default function Testimonials() {
             rel="noopener noreferrer"
             className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
           >
-            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
             Chat on WhatsApp for a Custom Demo
           </a>
         </div>

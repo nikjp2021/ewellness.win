@@ -41,7 +41,7 @@ export default function PrivacyPolicy() {
         <p>You have the right to:</p>
         <ul>
           <li>Access and update your personal information</li>
-          <li>Export your Holistic Wellness Records</li>
+          <li>Export your digital records</li>
           <li>Delete your account and data</li>
           <li>Object to certain processing activities</li>
         </ul>

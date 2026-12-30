@@ -1,7 +1,8 @@
 'use client';
 
 import Link from 'next/link';
-import { Menu, X, MessageCircle } from 'lucide-react';
+import { Menu, X } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { PRODUCT_URL, CONTACT } from '../data/verticals';
 
 const NAV_LINKS = [
@@ -50,7 +51,7 @@ export default function Navbar({
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-md bg-green-500 px-3.5 py-1.5 text-sm font-medium text-white shadow transition-colors hover:bg-green-600"
           >
-            <MessageCircle className="h-4 w-4" />
+            <WhatsAppIcon className="h-4 w-4" />
             Chat on WhatsApp
           </a>
           <a
@@ -70,7 +71,7 @@ export default function Navbar({
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center rounded-md bg-green-500 px-2.5 py-1.5 text-sm font-medium text-white shadow transition-colors hover:bg-green-600"
           >
-            <MessageCircle className="h-4 w-4" />
+            <WhatsAppIcon className="h-4 w-4" />
           </a>
           <button
             className="flex min-h-11 min-w-11 items-center justify-center rounded-md p-2 transition-colors hover:bg-accent/10"
@@ -103,7 +104,7 @@ export default function Navbar({
                 rel="noopener noreferrer"
                 className="min-h-11 w-full items-center justify-center gap-2 rounded-md bg-green-500 px-3 py-2.5 text-center text-sm font-medium text-white"
               >
-                <MessageCircle className="h-4 w-4" />
+                <WhatsAppIcon className="h-4 w-4" />
                 Chat on WhatsApp
               </a>
               <a

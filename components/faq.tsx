@@ -62,8 +62,8 @@ export default function FAQ() {
               loading="lazy"
               className="aspect-[4/3] w-full object-cover lg:aspect-[3/4] lg:max-h-[560px]"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent" />
-            <figcaption className="absolute inset-x-0 bottom-0 p-5 text-white">
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/35 to-transparent" />
+            <figcaption className="absolute inset-x-0 bottom-0 border-t border-white/15 bg-slate-950/65 p-5 text-white backdrop-blur-md">
               <span className="block text-base font-bold">Between sessions, progress keeps moving</span>
               <span className="block text-sm text-white/85">Daily check-ins and tasks land in the same record as every video session.</span>
             </figcaption>

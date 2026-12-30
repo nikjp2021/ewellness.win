@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, MessageCircle, Mic, PhoneOff, Video } from 'lucide-react';
+import { ArrowLeft, ArrowRight, CheckCircle2, ExternalLink, Mic, PhoneOff, Video } from 'lucide-react';
+import WhatsAppIcon from './whatsapp-icon';
 import { CONTACT, PRODUCT_URL, WORKSPACE_TABS, type Vertical } from '../data/verticals';
 
 const STEP_LABELS = ['The Use Case', 'Video & Records', 'Delegated Tasks', 'Tailored Workspace', 'Storefront', 'Launch Demo'] as const;
@@ -101,7 +102,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                   </div>
                   <figure className="relative overflow-hidden rounded-2xl shadow-lg ring-1 ring-black/5">
                     <img src={vertical.image} alt={vertical.imageAlt} loading="lazy" className="aspect-[4/3] w-full object-cover" />
-                    <figcaption className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 pt-10 text-sm font-semibold text-white">
+                    <figcaption className="absolute inset-x-0 bottom-0 border-t border-white/15 bg-slate-950/85 p-4 text-sm font-semibold text-white backdrop-blur-md">
                       {vertical.name} · {vertical.domain}
                     </figcaption>
                   </figure>
@@ -115,7 +116,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                     <h3 className="mt-2 text-2xl font-bold text-foreground">Every Session Recorded Straight Into the Client Account</h3>
                     <p className="mt-4 max-w-3xl text-lg text-muted-foreground">{vertical.videoBody}</p>
                     <ul className="mt-6 grid gap-2 sm:grid-cols-2">
-                      {['Active Video Engine: Google Meet (Default · Switchable)', 'Provider Role: Wellness Coach', 'Holistic Wellness Record (HWR) synced after each call', '4-pillar action plans attached to the record'].map((t) => (
+                      {['Active Video Engine: Google Meet (Default · Switchable)', 'Provider Role: Wellness Coach', 'Digital record synced after each call', '4-pillar action plans attached to the record'].map((t) => (
                         <li key={t} className="flex items-start gap-2 text-muted-foreground">
                           <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-primary" aria-hidden="true" />{t}
                         </li>
@@ -132,7 +133,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                       <span className="flex h-20 w-20 items-center justify-center rounded-full bg-white text-emerald-700 shadow-2xl">
                         <Video className="h-9 w-9" aria-hidden="true" />
                       </span>
-                      <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-black/60 to-transparent px-4 pb-3 pt-8 text-xs">
+                      <div className="absolute inset-x-0 bottom-0 flex items-center justify-between bg-slate-950/85 px-4 py-2.5 text-xs backdrop-blur">
                         <span className="font-semibold">Follow-up · {vertical.name}</span>
                         <span className="text-white/80">00:24:18</span>
                       </div>
@@ -254,7 +255,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                             className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                             style={{ objectPosition: i === 0 ? 'left top' : i === 1 ? 'center' : 'right top' }}
                           />
-                          <span className="absolute left-3 top-3 rounded-full bg-black/55 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white backdrop-blur">{item.tag}</span>
+                          <span className="absolute left-3 top-3 rounded-full bg-slate-950/85 px-2.5 py-1 text-[11px] font-bold uppercase tracking-wide text-white backdrop-blur">{item.tag}</span>
                         </div>
                         <div className="flex flex-1 flex-col p-4">
                           <p className="text-xs text-muted-foreground">{item.code}</p>
@@ -291,7 +292,7 @@ export default function InteractiveDeck({ vertical }: { vertical: Vertical }) {
                       rel="noopener noreferrer"
                       className="inline-flex min-h-12 items-center gap-2 rounded-md bg-emerald-600 px-5 py-3 text-sm font-semibold text-white shadow transition-colors hover:bg-emerald-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2"
                     >
-                      <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                      <WhatsAppIcon className="h-4 w-4" aria-hidden="true" />
                       Chat on WhatsApp to Get Started
                     </a>
                     <a

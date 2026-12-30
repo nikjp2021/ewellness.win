@@ -11,7 +11,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata = {
   title: 'eWellness.win — Electronic Wellness, Built to Win',
   description: 'One personal record and video-consultation platform for any practice that meets clients 1:1 — coaches, clinics, studios, trainers, nutritionists and consultants, under your own brand. Try live interactive demo for free.',
-  keywords: 'wellness platform, Google Meet, Holistic Wellness Record, HWR, behavioral coaching, life coaching, fitness, yoga, nutrition, Ayurveda',
+  keywords: 'client record platform, Google Meet consultations, coaching platform, behavioral coaching, life coaching, fitness, yoga, nutrition, Ayurveda',
   authors: [{ name: 'Nexus Wellness OS' }],
   creator: 'ewellness.win',
   publisher: 'Nexus Wellness OS',
