@@ -105,7 +105,7 @@ export default function Hero({ activeVertical, onCTAClick, onVerticalChange }: H
             </div>
 
             {/* Floating: client record card */}
-            <div className="absolute -bottom-8 left-3 w-[270px] max-w-[80%] rounded-2xl border border-border bg-white p-4 shadow-xl sm:-left-6">
+            <div className="w-[270px] max-w-[80%] rounded-2xl border border-border bg-white p-4 shadow-xl">
               <div className="flex items-center gap-2.5">
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-emerald-500 to-teal-700 text-xs font-bold text-white" aria-hidden="true">
                   AR
